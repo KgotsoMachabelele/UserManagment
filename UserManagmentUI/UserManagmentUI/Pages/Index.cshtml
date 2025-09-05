@@ -1,0 +1,170 @@
+﻿@page
+@using Microsoft.AspNetCore.Mvc.RazorPages
+
+@model IndexModel
+
+<div class="container">
+    <!-- Hero Section -->
+    <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-8">
+            <div class="hero-section bg-primary text-white p-5 rounded-3 shadow">
+                <i class="bi bi-people-fill display-1 mb-3"></i>
+                <h1 class="display-4 fw-bold mb-3">User Management System</h1>
+                <p class="lead fs-4">Simple UI using the Web API from Task 2</p>
+                <div class="mt-4">
+                    <a href="/Users" class="btn btn-light btn-lg me-3">
+                        <i class="bi bi-list-ul me-2"></i>View Users
+                    </a>
+                    <a href="/Users/Create" class="btn btn-outline-light btn-lg">
+                        <i class="bi bi-plus-circle me-2"></i>Add User
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row mb-5">
+        <div class="col-12 text-center mb-4">
+            <h2 class="text-primary">
+                <i class="bi bi-stars me-2"></i>System Features
+            </h2>
+            <p class="text-muted">Everything you need to manage users efficiently</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <i class="bi bi-eye-fill display-4 text-primary mb-3"></i>
+                    <h4 class="card-title">View Users</h4>
+                    <p class="card-text">Browse and manage all users in the system with a clean, responsive interface.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <i class="bi bi-plus-circle-fill display-4 text-success mb-3"></i>
+                    <h4 class="card-title">Create Users</h4>
+                    <p class="card-text">Add new users with intuitive forms and real-time validation.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <i class="bi bi-pencil-fill display-4 text-warning mb-3"></i>
+                    <h4 class="card-title">Edit & Update</h4>
+                    <p class="card-text">Modify user information quickly and efficiently.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header bg-light">
+                    <h4 class="card-title mb-0">
+                        <i class="bi bi-lightning-fill text-warning me-2"></i>Quick Actions
+                    </h4>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-md-3 mb-3">
+                            <a href="/Users" class="btn btn-outline-primary w-100 py-3">
+                                <i class="bi bi-list-ul display-6 d-block mb-2"></i>
+                                View All Users
+                            </a>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <a href="/Users/Create" class="btn btn-outline-success w-100 py-3">
+                                <i class="bi bi-person-plus display-6 d-block mb-2"></i>
+                                Add New User
+                            </a>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <a href="/Users" class="btn btn-outline-info w-100 py-3">
+                                <i class="bi bi-search display-6 d-block mb-2"></i>
+                                Search Users
+                            </a>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <a href="/Users" class="btn btn-outline-secondary w-100 py-3">
+                                <i class="bi bi-database display-6 d-block mb-2"></i>
+                                Manage Data
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="row mt-5">
+        <div class="col-12 text-center mb-4">
+            <h3 class="text-primary">
+                <i class="bi bi-graph-up me-2"></i>System Overview
+            </h3>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+            <div class="card text-center border-0 bg-light">
+                <div class="card-body">
+                    <i class="bi bi-people-fill display-4 text-primary mb-2"></i>
+                    <h2 class="text-primary">@Model.UsersCount</h2>
+                    <p class="text-muted mb-0">Total Users</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+            <div class="card text-center border-0 bg-light">
+                <div class="card-body">
+                    <i class="bi bi-check-circle-fill display-4 text-success mb-2"></i>
+                    <h2 class="text-success">Active</h2>
+                    <p class="text-muted mb-0">System Status</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+            <div class="card text-center border-0 bg-light">
+                <div class="card-body">
+                    <i class="bi bi-lightning-fill display-4 text-warning mb-2"></i>
+                    <h2 class="text-warning">Fast</h2>
+                    <p class="text-muted mb-0">Performance</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+            <div class="card text-center border-0 bg-light">
+                <div class="card-body">
+                    <i class="bi bi-shield-check display-4 text-info mb-2"></i>
+                    <h2 class="text-info">Secure</h2>
+                    <p class="text-muted mb-0">Data Protection</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    public class IndexModel : PageModel
+    {
+        private readonly ApiClient _api;
+        public int UsersCount { get; set; }
+
+        public IndexModel(ApiClient api)
+        {
+            _api = api;
+        }
+
+        public async Task OnGetAsync()
+        {
+            var users = await _api.GetUsersAsync();
+            UsersCount = users?.Count ?? 0;
+        }
+    }
+}

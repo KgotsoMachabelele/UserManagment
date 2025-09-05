@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\users\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\users\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserManagmentUI\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|c:\\users\\apeas\\source\\repos\\usermanagmentui\\usermanagmentui\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{141C301B-D195-4E40-ADE5-2062E6E3143B}|UserManagmentUI\\UserManagmentUI.csproj|solutionrelative:usermanagmentui\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Edit.cshtml.cs",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:58:51.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Index.cshtml.cs",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:56:10.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T13:04:03.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Delete.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T13:01:38.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Edit.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAIwJQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T13:00:05.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Create.cshtml.cs",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:49:49.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Create.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Create.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAD4v3QAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T12:04:05.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Index.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAD4vwYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T11:56:26.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Index.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAD4v54AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T11:53:38.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Users\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Users\\Delete.cshtml.cs",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Users\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T13:18:25.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\libman.json",
+              "RelativeDocumentMoniker": "UserManagmentUI\\libman.json",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\libman.json",
+              "RelativeToolTip": "UserManagmentUI\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T14:39:10.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T11:50:51.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Program.cs",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Program.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Program.cs",
+              "RelativeToolTip": "UserManagmentUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T11:37:28.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "UserManagmentUI\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagmentUI\\UserManagmentUI\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "UserManagmentUI\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T11:47:25.699Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Application.deps.json
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Application.runtimeconfig.json
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Application.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Application.pdb
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.csproj.AssemblyReference.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.AssemblyInfoInputs.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.AssemblyInfo.cs
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\refint\UserManagmentAPI.Application.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.pdb
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserManagmentAPI.Application.genruntimeconfig.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\ref\UserManagmentAPI.Application.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Domain.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\bin\Debug\net8.0\UserManagmentAPI.Domain.pdb
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Application\obj\Debug\net8.0\UserMana.14220BE9.Up2Date

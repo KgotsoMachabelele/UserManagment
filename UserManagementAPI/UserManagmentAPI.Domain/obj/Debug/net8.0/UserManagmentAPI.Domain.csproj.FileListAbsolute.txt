@@ -1,0 +1,14 @@
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\bin\Debug\net8.0\UserManagmentAPI.Domain.deps.json
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\bin\Debug\net8.0\UserManagmentAPI.Domain.runtimeconfig.json
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\bin\Debug\net8.0\UserManagmentAPI.Domain.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\bin\Debug\net8.0\UserManagmentAPI.Domain.pdb
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.csproj.AssemblyReference.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.AssemblyInfoInputs.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.AssemblyInfo.cs
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\refint\UserManagmentAPI.Domain.dll
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.pdb
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\UserManagmentAPI.Domain.genruntimeconfig.cache
+C:\Users\apeas\source\repos\UserManagementAPI\UserManagmentAPI.Domain\obj\Debug\net8.0\ref\UserManagmentAPI.Domain.dll

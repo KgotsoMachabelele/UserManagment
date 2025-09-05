@@ -1,0 +1,817 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.test\\intergration\\userendpointstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|solutionrelative:usermanagementapi.test\\intergration\\userendpointstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.test\\unit\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|solutionrelative:usermanagementapi.test\\unit\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\users\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\users\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\repository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\repository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\interface\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\interface\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\users\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\users\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.test\\intergration\\apifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|solutionrelative:usermanagementapi.test\\intergration\\apifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.test\\usermanagementapi.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|solutionrelative:usermanagementapi.test\\usermanagementapi.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\usermanagmentapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\usermanagmentapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ECA7B84-C220-4EA6-A513-E31638F7B601}|UserManagementAPI.Test\\UserManagementAPI.Test.csproj|solutionrelative:usermanagementapi.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\usermanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\usermanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\users\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\users\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\groups\\groupcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\groups\\groupcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\groups\\groupupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\groups\\groupupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\groups\\groupreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\groups\\groupreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\dtos\\permissions\\permissionreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\dtos\\permissions\\permissionreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\migrations\\20250904084737_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\migrations\\20250904084737_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\usermanagmentapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\usermanagmentapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\controllers\\groupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi\\controllers\\metricscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA9BA191-7C69-4254-A7DD-AF82809AF552}|UserManagementAPI\\UserManagementAPI.csproj|solutionrelative:usermanagementapi\\controllers\\metricscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\repository\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\repository\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\interface\\igrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\interface\\igrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\repository\\permissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\repository\\permissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagementapi.infrastructure\\usermanagementapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5CAA8C4E-EC99-4662-BFDE-8503CBF4003B}|UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj|solutionrelative:usermanagementapi.infrastructure\\usermanagementapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\helpermethods\\responseobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\helpermethods\\responseobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.application\\helpermethods\\validationresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7618D67C-D2A6-43A2-995B-D691B2278E8A}|UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj|solutionrelative:usermanagmentapi.application\\helpermethods\\validationresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\_group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\_group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\usergroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\usergroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\grouppermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\grouppermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|c:\\users\\apeas\\source\\repos\\usermanagementapi\\usermanagmentapi.domain\\interface\\ipermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963385C0-3310-4AE8-8D9E-B32F8E3C4E50}|UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj|solutionrelative:usermanagmentapi.domain\\interface\\ipermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Tests\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserManagmentAPI.Tests\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:31:25.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Users\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserUpdateDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Users\\UserUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:56:48.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIAwwCQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:40:07.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Repository\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\BaseRepository.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Repository\\BaseRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:25:50.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Unit\\UserServiceTests.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Test\\Unit\\UserServiceTests.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Unit\\UserServiceTests.cs",
+              "RelativeToolTip": "UserManagementAPI.Test\\Unit\\UserServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:12:52.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserEndpointsTests.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Intergration\\UserEndpointsTests.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Test\\Intergration\\UserEndpointsTests.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Intergration\\UserEndpointsTests.cs",
+              "RelativeToolTip": "UserManagementAPI.Test\\Intergration\\UserEndpointsTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:14:14.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserManagementAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:08:50.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Program.cs",
+              "RelativeToolTip": "UserManagementAPI\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:48:32.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Interface\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IBaseRepository.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Interface\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:22:01.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Interface\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:34:05.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserReadDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Users\\UserReadDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserReadDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Users\\UserReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:26:14.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T05:48:37.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GroupService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\GroupService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Services\\GroupService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\GroupService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Services\\GroupService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAB4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:45:50.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Services\\BaseService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Services\\BaseService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Services\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:48:11.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "APIFactory.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Intergration\\APIFactory.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Test\\Intergration\\APIFactory.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\Intergration\\APIFactory.cs",
+              "RelativeToolTip": "UserManagementAPI.Test\\Intergration\\APIFactory.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:14:34.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserManagementAPI.Test.csproj",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\UserManagementAPI.Test.csproj",
+              "RelativeDocumentMoniker": "UserManagementAPI.Test\\UserManagementAPI.Test.csproj",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\UserManagementAPI.Test.csproj",
+              "RelativeToolTip": "UserManagementAPI.Test\\UserManagementAPI.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T18:11:43.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserManagmentAPI.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\UserManagmentAPI.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T12:17:28.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Test\\UnitTest1.cs",
+              "RelativeToolTip": "UserManagementAPI.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:44:36.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GroupReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupReadDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupReadDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupReadDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:40:10.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PermissionReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Permissions\\PermissionReadDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Permissions\\PermissionReadDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Permissions\\PermissionReadDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Permissions\\PermissionReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:44:12.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserCreateDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Users\\UserCreateDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Users\\UserCreateDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Users\\UserCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:30:24.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\MappingProfile.cs",
+              "RelativeToolTip": "UserManagementAPI\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:13:00.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserManagementAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\UserManagementAPI.csproj",
+              "RelativeDocumentMoniker": "UserManagementAPI\\UserManagementAPI.csproj",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\UserManagementAPI.csproj",
+              "RelativeToolTip": "UserManagementAPI\\UserManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T14:12:08.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GroupUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupUpdateDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupUpdateDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupUpdateDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:59:20.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GroupCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupCreateDto.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupCreateDto.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\DTOs\\Groups\\GroupCreateDto.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\DTOs\\Groups\\GroupCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:01:18.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:00:42.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "UserManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\appsettings.json",
+              "RelativeToolTip": "UserManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T12:46:14.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250904084737_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Migrations\\20250904084737_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Migrations\\20250904084737_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Migrations\\20250904084737_InitialCreate.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Migrations\\20250904084737_InitialCreate.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:47:38.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:40:38.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:14:12.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserManagmentAPI.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj",
+              "RelativeToolTip": "UserManagmentAPI.Application\\UserManagmentAPI.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T02:23:18.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IBaseService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Interfaces\\IBaseService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IBaseService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Interfaces\\IBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:43:08.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IGroupService.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\Interfaces\\IGroupService.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\Interfaces\\IGroupService.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\Interfaces\\IGroupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:44:22.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GroupsController.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\GroupsController.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI\\Controllers\\GroupsController.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\GroupsController.cs",
+              "RelativeToolTip": "UserManagementAPI\\Controllers\\GroupsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIBJwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:59:55.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MetricsController.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\MetricsController.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI\\Controllers\\MetricsController.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI\\Controllers\\MetricsController.cs",
+              "RelativeToolTip": "UserManagementAPI\\Controllers\\MetricsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:01:19.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IGroupRepository.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Interface\\IGroupRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IGroupRepository.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Interface\\IGroupRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:34:26.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\GroupRepository.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Repository\\GroupRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\GroupRepository.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Repository\\GroupRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIBJwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:44:43.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PermissionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\PermissionRepository.cs",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\Repository\\PermissionRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\Repository\\PermissionRepository.cs",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\Repository\\PermissionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:48:27.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserManagementAPI.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj",
+              "RelativeToolTip": "UserManagementAPI.Infrastructure\\UserManagementAPI.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T12:12:56.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ResponseObject.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\HelperMethods\\ResponseObject.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\HelperMethods\\ResponseObject.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\HelperMethods\\ResponseObject.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\HelperMethods\\ResponseObject.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T02:57:47.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ValidationResults.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\HelperMethods\\ValidationResults.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Application\\HelperMethods\\ValidationResults.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Application\\HelperMethods\\ValidationResults.cs",
+              "RelativeToolTip": "UserManagmentAPI.Application\\HelperMethods\\ValidationResults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:00:53.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_Group.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\_Group.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\_Group.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\_Group.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\_Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:55:51.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserGroup.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\UserGroup.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\UserGroup.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\UserGroup.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\UserGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:44:16.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:02:36.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GroupPermission.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\GroupPermission.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\GroupPermission.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\GroupPermission.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\GroupPermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:50:13.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\Permission.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\Permission.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\Permission.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:56:43.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:54:30.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IPermissionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IPermissionRepository.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Domain\\Interface\\IPermissionRepository.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Domain\\Interface\\IPermissionRepository.cs",
+              "RelativeToolTip": "UserManagmentAPI.Domain\\Interface\\IPermissionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:34:56.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagmentAPI.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\apeas\\source\\repos\\UserManagementAPI\\UserManagmentAPI.Tests\\Class1.cs",
+              "RelativeToolTip": "UserManagmentAPI.Tests\\Class1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:53:17.724Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
